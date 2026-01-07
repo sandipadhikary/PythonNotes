@@ -1,0 +1,6 @@
+a = int(input("Enter first number :" ))
+# print(int(a))
+b = int(input("Enter second number:" ))
+# print (int(b))
+c = (a)+(b)
+print("The sum of this number is: ",int(c))
